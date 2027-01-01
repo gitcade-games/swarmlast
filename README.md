@@ -27,13 +27,13 @@ Mobile: the **d-pad** (or just drag on the canvas). **Space/Enter** start, **Esc
 |---|---|---|
 | `move-topdown-360@1.0.0` | library behavior | normalized twin-stick movement + drag-to-steer for touch |
 | `shoot@1.0.0` | library behavior | the player's auto-fire, aimed at the nearest enemy |
-| `wave-spawner@1.1.0` | library system | escalating waves of chasers from spawn points |
+| `wave-spawner@1.1.1` | library system | escalating waves of chasers from spawn points |
 | `ai-chase` + `contact-damage` + `health-and-death` | library behaviors | each enemy pursues, hurts on touch, and dies (with a score bounty) |
 | `timer-countdown@1.0.0` | library system | survive the clock → **win** |
 | `win-lose-conditions@1.1.0` | library system | one death → **lose** |
 | `explosion@1.0.0` ×2 + `sparkle@1.0.0` | library FX | kill burst (`enemy-died`), death burst (`player-died`), level-up sparkle |
 | `level-progression@1.0.0` | library system | a `level` counter that ratchets up on score (`scoreGte`) |
-| `score@1.0.0` + `persistence` + `manifest.persist` | library | score + declarative cross-run high score (no host save code) |
+| `score@2.0.0` + `persistence` + `manifest.persist` | library | score + declarative cross-run high score (no host save code) |
 | `tap-emit` + scene `flow.on` | library UI + SDK | the data-driven title → play → over flow |
 | `hud-bar` | library UI | the health bar (mirrors the player's HP) |
 | `scale-by-state` ×2 | library behavior | reads the live `level` and ramps each enemy's hp (once, at spawn) + chase speed (every tick) |
