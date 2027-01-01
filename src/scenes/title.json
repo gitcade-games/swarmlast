@@ -6,7 +6,7 @@
   "entities": [
     {
       "id": "title-text",
-      "sprite": { "kind": "text", "text": "SURVIVAL ARENA", "font": "54px monospace", "color": "#ffcd75", "align": "center" },
+      "sprite": { "kind": "text", "text": "SWARMLAST", "font": "54px monospace", "color": "#ffcd75", "align": "center" },
       "size": { "w": 760, "h": 56 },
       "position": { "x": 400, "y": 120 },
       "tags": ["ui"],

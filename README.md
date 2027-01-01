@@ -1,6 +1,6 @@
-# Survival Arena — a GitCade ecosystem game
+# Swarmlast — a GitCade ecosystem game
 
-A Vampire-Survivors-lite and the **FX showcase** of the seed set: auto-fire at
+An auto-firing swarm survival game and the **FX showcase** of the seed set: auto-fire at
 escalating swarms of chasers, dodge with twin-stick movement, and stay alive for
 75 seconds. A local explosion burst on every kill, a death burst, a level-up
 sparkle, a screen-shake when you take a hit, and a generative chiptune loop. The

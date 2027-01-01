@@ -1,5 +1,5 @@
 /**
- * Survival Arena bootstrap (host glue). The GAME is data — game.json + config.json +
+ * Swarmlast bootstrap (host glue). The GAME is data — game.json + config.json +
  * the three JSON scenes (title → play → over) wired by `flow.on` edges, composing
  * @gitcade/library + SDK parts ONLY. There are NO custom behaviors: the level-driven
  * enemy toughness/speed ramp is pure DATA via two library `scale-by-state` instances

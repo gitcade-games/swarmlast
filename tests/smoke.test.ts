@@ -9,7 +9,7 @@ import over from "../src/scenes/over.json";
 import { registerCustomBehaviors } from "../src/custom-behaviors/index.js";
 
 /**
- * The headless smoke boot `gitcade validate` defers to. Survival Arena's build is the
+ * The headless smoke boot `gitcade validate` defers to. Swarmlast's build is the
  * three-scene data flow (title → play → over wired by `flow.on`) composing library
  * parts only — the level-driven enemy toughness/speed ramp is data now (two
  * `scale-by-state` instances; no custom behavior). Boots on the full library
@@ -36,7 +36,7 @@ const park = (game: ReturnType<typeof boot>) => {
   }
 };
 
-describe("survival-arena smoke (data flow)", () => {
+describe("swarmlast smoke (data flow)", () => {
   it("boots the entry (title) scene and runs frames without throwing", () => {
     const game = boot();
     expect(game.scene.id).toBe("title");
@@ -157,7 +157,7 @@ describe("survival-arena smoke (data flow)", () => {
  * The HUD is DATA: the `format-binding` system in each scene derives it — a const max,
  * a child-entity hp source, a ceil, and a value→label outcome map.
  */
-describe("survival-arena HUD (format-binding)", () => {
+describe("swarmlast HUD (format-binding)", () => {
   it("derives hp/maxHp/clock on play from data (entity-state source + const + ceil)", () => {
     const game = boot();
     game.world.events.emit("start-pressed");
